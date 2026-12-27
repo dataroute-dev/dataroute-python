@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataroute"
+version = "0.1.0"
+description = "Official zero-dependency Python SDK for the DataRoute unified public data API and MCP gateway."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "DataRoute", email = "support@dataroute.dev" }
+]
+keywords = [
+  "dataroute",
+  "public-data",
+  "api-sdk",
+  "social-data",
+  "web-scraping",
+  "serp",
+  "mcp",
+  "ai-agents"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Typing :: Typed"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://dataroute.dev"
+Documentation = "https://dataroute.dev/mcp-docs"
+Pricing = "https://dataroute.dev/pricing"
+Repository = "https://github.com/dataroute-dev/dataroute-python"
+Issues = "https://github.com/dataroute-dev/dataroute-python/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dataroute = ["py.typed"]
